@@ -19,10 +19,7 @@ public:
    int rightheight=height(root->right);
 
 if(abs(leftheight-rightheight)>1)return -1;
-if(leftheight==-1 || rightheight ==-1)return -1;
    return max(leftheight,rightheight)+1;
-
-
     }
 
     bool isBalanced(TreeNode* root) {
