@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1154-day-of-the-year) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1507-reformat-date](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1507-reformat-date) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/0997-find-the-town-judge) |
 | [1338-reduce-array-size-to-the-half](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [1357-apply-discount-every-n-orders](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/sharvilpawar123-source/Leetcode-Solutions/tree/master/2295-replace-elements-in-an-array) |
